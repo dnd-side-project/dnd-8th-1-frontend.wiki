@@ -35,11 +35,24 @@
 - 커밋 시 아래 규칙을 참고해 메세지를 작성하자, 영어로 작성할 필요는 없다.
 - issue-number는 Github의 issue를 발급하고, 생성된 번호를 사용한다.
 
-<div align="center">
- <img width="500" alt="image" src="https://user-images.githubusercontent.com/87177577/212558474-1449922e-efce-4a62-ae74-678d9ac946cd.png">
-</div>
+prefix | 설명
+-- | --
+✨ feat | 새로운 기능을 추가할  경우
+🐛 fix | 버그를 고친 경우
+💄 design | CSS 등 사용자 UI 디자인 변경
+🚑 hotfix | 급하게 치명적인 버그를 고쳐야 하는 경우
+🎨 style | 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
+♻️ refactor | 프로덕션 코드 리팩터링
+💡 comment | 필요한 주석 추가 및 변경
+📝 docs | 문서를 수정한 경우
+✅ test | 테스트 추가, 테스트 리팩터링 (프로덕션 코드 변경 X)
+🔧 env | 프로젝트 환경 설정
+🤡 mock | msw 관련
+🎉 init | 프로젝트 첫 설정
+🚚 rename | 파일 혹은 폴더 명을 수정했거나 옮기는 작업만인 경우
+🔥 remove | 파일을 삭제하는 작업만 수행한 경우
+📦 chore | 빌드 태스트 업데이트, 패키지 매니저 설정 (프로덕션 코드 변경 X)
 
-- env : 프로젝트 초기 설정
 - 전체적으로 느낌표가 들어간 부분은 느낌표를 제외하고, 모두 대문자로 통일한다.
 - husky를 사용 한다.
 
