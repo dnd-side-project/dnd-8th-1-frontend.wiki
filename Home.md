@@ -1,1 +1,1 @@
-Welcome to the dnd-8th-1-frontend wiki!
+DND 8기 1조 위키입니다.
