@@ -67,7 +67,8 @@ prefix | 설명
 - `prefix : PR 내용 #issue-number`
 
 ## PR Conventions
-- develop에는 `squash and merge`, main에는 `rebase and merge`를 진행한다.
+- PR 후 리뷰어에게 PR 검토를 요청한다.
+- approve 후 develop에는 `squash and merge`, main에는 `rebase and merge`를 진행한다.
 
 ## Code
 
