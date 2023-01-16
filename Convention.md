@@ -64,7 +64,10 @@ prefix | 설명
 - feature -> (배포) main
 
 ## PR Title Conventions
-- `feature/{issue-number} {desc}`
+- `prefix : PR 내용 #issue-number`
+
+## PR Conventions
+- develop에는 `squash and merge`, main에는 `rebase and merge`를 진행한다.
 
 ## Code
 
