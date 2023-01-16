@@ -70,7 +70,7 @@ prefix | 설명
 - PR 후 리뷰어에게 PR 검토를 요청한다.
 - approve 후 develop에는 `squash and merge`, main에는 `rebase and merge`를 진행한다.
 
-## Code
+## Prettier & ESLint
 
 ### prettier.json
 ```json
