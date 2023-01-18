@@ -1,4 +1,3 @@
-# Template & Code Review
 ## Template
 
 ### PR Template
