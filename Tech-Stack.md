@@ -40,7 +40,7 @@
 ### Package Manager 
 
 <div>
-      <img alt="Yarn" src="https://img.shields.io/badge/Yarn-2C8EBB?style=flat-square&logo=Yarn&logoColor=white"/>
+      <img alt="Yarn berry" src="https://img.shields.io/badge/Yarn berry-2C8EBB?style=flat-square&logo=Yarn&logoColor=white"/>
 </div>
 
 ### Convention
