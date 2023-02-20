@@ -92,6 +92,6 @@ export default useRequestCandidate
 - 매개 변수로 error 객체를 받아오게 된다.
 
 ## 입문 할 때 보면 좋은 글
-[kimhyo_0218 - react query 시리즈](https://velog.io/@kimhyo_0218/React-Query-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-useQuery)
-[jkl1545 - react-query](https://velog.io/@jkl1545/React-Query)
+- [kimhyo_0218 - react query 시리즈](https://velog.io/@kimhyo_0218/React-Query-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-useQuery)
+- [jkl1545 - react-query](https://velog.io/@jkl1545/React-Query)
 
