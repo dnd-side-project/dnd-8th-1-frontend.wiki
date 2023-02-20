@@ -42,7 +42,7 @@ const useMeetDetail = (eventId: number) => {
 
 # useMutation 관련 hook
 
-## ex) useRequestCandidate**
+## ex) useRequestCandidate
 ```ts
 const useRequestCandidate = (
   eventId: number,
