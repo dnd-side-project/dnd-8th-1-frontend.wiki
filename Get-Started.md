@@ -93,4 +93,4 @@ yarn storybook
 
 # 🚀 Deploy URL
 
-[Deploy Danverse URL](https://danverse.vercel.app/)
+[Danverse URL](https://danverse.vercel.app/)
