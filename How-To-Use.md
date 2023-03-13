@@ -16,4 +16,4 @@
 
 |공연 정보 (메인 페이지)|
 |------|
-|<img src="https://user-images.githubusercontent.com/87177577/224743620-07eb4d26-1d82-4d58-9260-74ca3167195b.gif" width="1200"/>|
+|<img src="https://user-images.githubusercontent.com/87177577/224743620-07eb4d26-1d82-4d58-9260-74ca3167195b.gif" width="800"/>|
