@@ -1,6 +1,7 @@
 # 🛠️ ENV
+
+## .env.development
 ```
-//.env.development
 NEXT_PUBLIC_API_END_POINT=https://danverse.o-r.kr/
 NEXT_PUBLIC_GOOGLE_CLIENT_ID=660329626176-s20348mpdpcu5gojab3g4jl92lphm7n3.apps.googleusercontent.com
 NEXT_PUBLIC_GOOGLE_REDIRECT_URI=https://localhost:3001/oauth/callback
