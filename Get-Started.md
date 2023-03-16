@@ -9,7 +9,7 @@ NEXT_PUBLIC_GOOGLE_CLIENT_SECREET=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
 ```
 
 
-# 💻 localhost.pem, localhost-key.pem 파일 다운로드
+# 💻 localhost.pem, localhost-key.pem download
 
 ## Mac
 
