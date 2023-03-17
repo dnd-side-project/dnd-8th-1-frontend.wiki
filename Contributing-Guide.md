@@ -1,6 +1,4 @@
-## 컨벤션 규칙
-
-## Naming
+## Code Convention
 
 ### 변수명
 
@@ -22,7 +20,9 @@
 ### 이벤트 핸들러 네이밍
 - 함수이름은 `handle~`로 통일한다.
 
-## Issue Conventions
+## Git Convention
+
+### Issue Conventions
 
 - Issue 내용은 Todo-List 형식으로 작성한다.
 - Issue 단위는 기능 단위로 작성한다.
@@ -30,7 +30,7 @@
     - feat/Issue 명
     - fix/Issue 명
 
-## Commit Message Conventions
+### Commit Message Conventions
 
 - 커밋 시 아래 규칙을 참고해 메세지를 작성하자, 영어로 작성할 필요는 없다.
 - issue-number는 Github의 issue를 발급하고, 생성된 번호를 사용한다.
@@ -56,17 +56,17 @@ prefix | 설명
 - 전체적으로 느낌표가 들어간 부분은 느낌표를 제외하고, 모두 대문자로 통일한다.
 - husky를 사용 한다.
 
-## Github branching
+### Github branching
 
 - `develop` : 배포 (버전)
 - `feature/{issue-number}` : 기능 구현 branch
 - `fix/{issue-number}` : 버그 수정 branch
 - feature -> (배포) main
 
-## PR Title Conventions
+### PR Title Conventions
 - `prefix : PR 내용 #issue-number`
 
-## PR Conventions
+### PR Conventions
 - PR 후 리뷰어에게 PR 검토를 요청한다.
 - approve 후 develop에는 `squash and merge`, main에는 `rebase and merge`를 진행한다.
 
