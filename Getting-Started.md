@@ -14,18 +14,18 @@ NEXT_PUBLIC_GOOGLE_CLIENT_SECREET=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
 ## Mac
 
 1. 터미널에서 `mkcert` or `nss` 설치
-```
+```bash
 brew install mkcert
 brew install nss // Firefox 사용할 경우
 ```
 
 2. 터미널에서 다음 명령 실행
-```
+```bash
 mkcert -install
 ```
 
 3. mkcert에서 서명한 사이트에 대한 인증서를 생성
-```
+```bash
 mkcert localhost
 ```
 
@@ -33,17 +33,17 @@ mkcert localhost
 
 1. chocolatey 설치 후 다음 명령어 입력
 [설치 링크](https://chocolatey.org/install)
-```
+```bash
 choco install mkcert
 ```
 
 2. mkcert 설치 명령어 입력
-```
+```bash
 mkcert -install
 ```
 
 3. localhost에 대한 key, cert를 현재 경로에 생성
-```
+```bash
 mkcert localhost
 ```
 
