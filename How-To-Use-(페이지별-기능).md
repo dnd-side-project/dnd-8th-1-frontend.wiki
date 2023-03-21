@@ -1,5 +1,5 @@
 # 로그인
-|로그인 페이지 <br> (`/signup`)|
+|<h2>로그인 페이지 (`/signup`)</h2>|
 |------|
 |<img src="https://user-images.githubusercontent.com/87177577/224744772-b3421e2f-fa73-40af-9327-9f08dea1963a.gif" width="800"/>
 | 기능 요구 사항|
