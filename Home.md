@@ -54,7 +54,7 @@
 ### 기획 배경
 <div align="center">
 <img width="659" alt="image (6)" src="https://user-images.githubusercontent.com/74234333/226604941-f702ec53-a34a-47fa-aa67-3716377be3f0.png" align="center">
-<div />
+</div>
 
 - 기존의 플랫폼의 경우, 댄스 팀, 동아리, 학원 등 세분화 커뮤니티로다양한 댄스팀이 서로 교류할 수 있는 플랫폼이 부족하다.
 - 또한, 댄스팀 공연을 보고 나서 댄스팀의 상세정보와 그 소속팀원의 세부정보를 알 수 없어 아쉬워 한다.
