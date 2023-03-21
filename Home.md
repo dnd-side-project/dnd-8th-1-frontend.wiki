@@ -20,7 +20,9 @@
 
 ## 프로젝트 개요
 ### 댄스 문화 교류
+<div align="center">
 <img width="659" alt="image (7)" src="https://user-images.githubusercontent.com/74234333/226604987-1b343f68-c274-4b71-a04c-e5c885458f09.png">
+</div>
 
 현황
 1. "활동 교류"
@@ -50,8 +52,9 @@
   - 공연 후 댄스팀에 대한 정보를 대부분 찾아 본다.
 
 ### 기획 배경
-<img width="659" alt="image (6)" src="https://user-images.githubusercontent.com/74234333/226604941-f702ec53-a34a-47fa-aa67-3716377be3f0.png">
-
+<div align="center">
+<img width="659" alt="image (6)" src="https://user-images.githubusercontent.com/74234333/226604941-f702ec53-a34a-47fa-aa67-3716377be3f0.png" align="center">
+<div />
 - 기존의 플랫폼의 경우, 댄스 팀, 동아리, 학원 등 세분화 커뮤니티로다양한 댄스팀이 서로 교류할 수 있는 플랫폼이 부족하다.
 - 또한, 댄스팀 공연을 보고 나서 댄스팀의 상세정보와 그 소속팀원의 세부정보를 알 수 없어 아쉬워 한다.
 - 댄스 공연을 준비하거나 장소를 대여할 때, 대부분 지인 추천과 검색을 이용하게 되므로 처음 입문하는 사람의 경우 플랫폼의 부재를 통해 겪을 수 있는 어려움이 있다.
