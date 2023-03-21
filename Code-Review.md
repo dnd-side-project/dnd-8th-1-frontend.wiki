@@ -25,3 +25,6 @@
 > 
 > 작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.
 >
+
+## 예시
+![image](https://user-images.githubusercontent.com/74234333/226606198-d9fe3b63-3e59-48e0-ae2f-4981eb17b38b.png)
