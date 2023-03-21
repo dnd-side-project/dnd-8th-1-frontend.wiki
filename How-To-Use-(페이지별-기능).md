@@ -19,9 +19,8 @@
 |<img src="https://user-images.githubusercontent.com/74234333/226590637-46b9fb7a-1663-48e3-a147-e1a82fc7e6ee.gif" width="800"/>|
 | 기능 요구 사항|
 |<ul><li>유저는 콜라보/쉐어 게시물을 최신 순, 페이지네이션으로 조회할 수 있다.</li><li>유저는 지역, 유형을 선택하여 필터링 된 게시물을 볼 수 있다.</li><li>유저는 하단의 플로팅 버튼을 클릭하여 콜라보/쉐어 작성 페이지로 이동할 수 있다.</li></ul>|
-|만나기(콜라보/쉐어) 글 작성 페이지 <br> (`/meet/edit`)|
 
-
+|만나기 글 작성 페이지 <br> (`/meet/edit`)|
 |------|
 |<img src="https://user-images.githubusercontent.com/74234333/226592347-1be28330-f6dd-4c4a-84e1-4b53b74e834b.gif" width="800"/>|
 | 기능 요구 사항|
