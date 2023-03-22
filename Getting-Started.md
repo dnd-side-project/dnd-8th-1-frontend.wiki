@@ -47,7 +47,7 @@ mkcert -install
 mkcert localhost
 ```
 
-# 🙆‍♀️ Get Started
+# 🙆‍♀️ Getting Started
 
 - node version - `16.18.1`
 - platform - mac, window 등
