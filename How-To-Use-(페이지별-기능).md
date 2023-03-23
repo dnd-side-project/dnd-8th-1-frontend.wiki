@@ -47,7 +47,7 @@
 - 유저는 게시글의 이미지를 업로드 할 수 있다.
 - 유저가 게시글을 수정할 경우, 이전의 내용을 확인할 수 있다.
 
-## 만나기 글 상세 페이지 <br> (`/meet/[meetId]`)
+## 만나기 글 상세 페이지 (`/meet/[meetId]`)
 
 <img src="https://user-images.githubusercontent.com/74234333/226595520-1e03b505-72d1-4b37-aaca-850844affe22.gif" width="800"/>
 
