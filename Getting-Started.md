@@ -16,6 +16,7 @@ git clone https://github.com/dnd-side-project/dnd-8th-1-frontend.git
 ```
 yarn init-https
 ```
+<br/>
 
 3. 환경 변수 파일 추가(.env.development)
 
@@ -25,6 +26,7 @@ NEXT_PUBLIC_GOOGLE_CLIENT_ID=660329626176-s20348mpdpcu5gojab3g4jl92lphm7n3.apps.
 NEXT_PUBLIC_GOOGLE_REDIRECT_URI=https://localhost:3001/oauth/callback
 NEXT_PUBLIC_GOOGLE_CLIENT_SECREET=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
 ```
+<br/>
 
 4. yarn 버전 확인 후 yarn `1.x` 버전일 경우 적용
 
