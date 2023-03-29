@@ -12,7 +12,6 @@
 
 ## Convention
 - [🧩  Code Review](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Code-Review)
-### Notion 외부 링크
 - [🖥 Code Convention](https://general-chicory-396.notion.site/2a25b01bc59241fdb5c8742d0e15b89a)
 - [🔀  Git Convention](https://general-chicory-396.notion.site/Git-f37a787dada84b9ca01fdefd7e372557)
 - [💄 ESLint + Prettier](https://general-chicory-396.notion.site/ESLint-Prettier-baaf3c18938c4053a2fdd9ab4d56af7a)
