@@ -1,4 +1,5 @@
 # [Home](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki)
+- [💫 배포 URL](https://danverse.vercel.app/)
 
 ## Project
 - [🪩 시작하기](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Getting-Started)
