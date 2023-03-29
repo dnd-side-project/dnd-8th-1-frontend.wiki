@@ -11,7 +11,7 @@ git clone https://github.com/dnd-side-project/dnd-8th-1-frontend.git
 ```
 <br/>
 
-2. localhost.pem, localhost-key.pem Download
+2. localhost.pem, localhost-key.pem Download (mac 유저만 해당)
 
 ```
 yarn init-https
