@@ -5,7 +5,7 @@
 - [🪩 시작하기](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Getting-Started)
 - [🎞 프로젝트 개요](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94)
 - [🏘️ 팀 문화](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/%F0%9F%8F%98%EF%B8%8F-Danverse-Culture)
-- [⚔ 기술 스택 및 선정 이유 (미완성)](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Tech-Stack)
+- [⚔ 기술 스택 및 선정 이유](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Tech-Stack)
 - [⚙ 프로젝트 설계](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Project-Architecture) 
 - [🏷 페이지 별 기능](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/How-To-Use-(%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EA%B8%B0%EB%8A%A5))
 
