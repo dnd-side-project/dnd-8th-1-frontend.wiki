@@ -1,12 +1,16 @@
 # 💻 localhost.pem, localhost-key.pem Download(for window)
+
+1. install mkcert
 ```
 choco install mkcert
 ```
 
+2. 루트 CA 에 mkcert 추가
 ```
 mkcert -install
 ```
 
+3. 인증서 생성
 ```
 mkcert \
 -cert-file localhost.pem \
