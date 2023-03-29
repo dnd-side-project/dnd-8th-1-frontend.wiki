@@ -1,4 +1,18 @@
-# 💻 localhost.pem, localhost-key.pem Download
+# 💻 localhost.pem, localhost-key.pem Download(for window)
+```
+choco install mkcert
+```
+
+```
+mkcert -install
+```
+
+```
+mkcert \
+-cert-file localhost.pem \
+-key-file localhost-key.pem \
+*.danverse.vercel.app danverse.vercel.app
+```
 
 
 # 🙆‍♀️ Getting Started
