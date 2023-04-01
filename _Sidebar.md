@@ -21,6 +21,8 @@
 - [📷 스프린트 백로그 (리팩터링 전)](https://general-chicory-396.notion.site/4297829cbf3b4325a226a2c779159202)
 - [📽 스프린트 회고 모음 (미작성) ]()
 
+## Release Note
+
 ## 외부 문서
 - [🎨 프로젝트 기획 Figma](https://www.figma.com/file/rQJKj4oYN9ohanoTIlWFh0/%5BDND%5D?node-id=1-328&t=steBK3YqU1pPaPXL-0)
 - [📔 프로젝트 Notion](https://www.notion.so/9a8c05c054dc4033a031348d4f5397be)
