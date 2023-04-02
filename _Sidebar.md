@@ -14,7 +14,7 @@
 - [🧩  Code Review](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Code-Review)
 - [🖥 Code Convention](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Code-Convention)
 - [🔀  Git Convention](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Git-Convention)
-- [💄 ESLint + Prettier](https://general-chicory-396.notion.site/ESLint-Prettier-baaf3c18938c4053a2fdd9ab4d56af7a)
+- [💄 ESLint + Prettier](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/Eslint---Prettier)
 - [📃 PR, Issue Template](https://general-chicory-396.notion.site/PR-Template-issue-Template-50f9f31c296243f3924fbd4e1870a58a)
 
 ## 스프린트
