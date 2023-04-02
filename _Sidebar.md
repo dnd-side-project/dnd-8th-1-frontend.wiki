@@ -18,8 +18,9 @@
 - [📃 PR, Issue Template](https://github.com/dnd-side-project/dnd-8th-1-frontend/wiki/PR-Template---issue-Template)
 
 ## 스프린트
-- [📷 스프린트 백로그 (리팩터링 전)](https://general-chicory-396.notion.site/4297829cbf3b4325a226a2c779159202)
+- [📷 스프린트 백로그 (리팩터링 전, Notion)](https://general-chicory-396.notion.site/4297829cbf3b4325a226a2c779159202)
 - [📽 스프린트 회고 모음 (미작성) ]()
+- [💎 리팩터링 일지 (Discussion)](https://github.com/dnd-side-project/dnd-8th-1-frontend/discussions/categories/01-refactoring)
 
 ## Release Note
 
