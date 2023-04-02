@@ -204,4 +204,4 @@ Issue 사용 예시
     - 예시 : `feature/{issue-number}` : 기능 구현 branch, `fix/{issue-number}` : 버그 수정 branch
 - 기능 브랜치를 `develop` 브랜치로 머지할 때는 `squash and merge` 를 사용한다.
 - 개발이 완료되고, `develop` 브랜치를 `main` 브랜치로 머지할 때는 `rebase and merge` 를 사용한다.
-- 참고 자료 : [[GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.nhncloud.com/posts/122)](https://meetup.nhncloud.com/posts/122)
+- 참고 자료 : [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.nhncloud.com/posts/122)
