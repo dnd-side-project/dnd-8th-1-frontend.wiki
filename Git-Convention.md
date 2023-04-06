@@ -113,14 +113,12 @@ prefix | 설명
     - `[feat] - Issue 명`
     - `[fix] - Issue 명`
 
-![Issue 사용 예시](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/33e8775f-6426-49a0-99d6-02788987afe9/Untitled.png)
-
+![이슈 사용 예시](https://user-images.githubusercontent.com/87177577/230407878-9a1fa3e7-b3d1-425e-ba04-5390ad452ebd.png)
 Issue 사용 예시
 
 # Pull Request
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1c4a13df-3967-497f-a0fc-4874c03d89c0/Untitled.png)
-
+![image](https://user-images.githubusercontent.com/87177577/230408110-712ed7ba-17a3-4a80-ae93-b6fb1721265a.png)
 - 각 기능 브랜치에 대한 PR의 제목은 
 `깃모지 prefix : 브랜치를 총괄하는 내용` 으로 한다.
     - 예시 : **`📝 docs: PR 템플릿 가이드 라인 추가`**
