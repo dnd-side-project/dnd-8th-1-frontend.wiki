@@ -28,4 +28,4 @@
 - [🎨 프로젝트 기획 Figma](https://www.figma.com/file/rQJKj4oYN9ohanoTIlWFh0/%5BDND%5D?node-id=1-328&t=steBK3YqU1pPaPXL-0)
 - [📔 프로젝트 Notion](https://www.notion.so/9a8c05c054dc4033a031348d4f5397be)
 - [📜 API 명세 (Swagger)](https://danverse.o-r.kr/swagger-ui/index.html)
-- [🎥 프로젝트 시연 연상  (Youtube) (미완성)]()
+- [🎥 프로젝트 시연 영상  (Youtube)](https://www.youtube.com/watch?v=Du60AA6pEis)
